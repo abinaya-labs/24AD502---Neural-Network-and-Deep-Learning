@@ -1,1 +1,0 @@
-# 24AD502---Neural-Network-and-Deep-Learning
